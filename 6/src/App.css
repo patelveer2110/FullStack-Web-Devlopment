@@ -1,0 +1,167 @@
+/* Global Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #226fe243;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+
+}
+
+#root {
+  /* max-width: 600px; */
+  width: 100%;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Input and Button */
+input[type="text"] {
+  padding: 12px 16px;
+  width: 60%;
+  border: 2px solid #d0d7de;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+input[type="text"]:focus {
+  border-color: #4c63b6;
+  outline: none;
+}
+
+button.add-btn {
+  padding: 12px 20px;
+  background-color: #4c63b6;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: background-color 0.3s;
+}
+.voice-btn {
+  padding: 12px 20px;
+  background-color: #4c63b6;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-left: 10px;
+  margin-bottom: 12px; /* 👈 Add margin-bottom */
+  transition: background-color 0.3s;
+}
+
+.voice-btn.listening {
+  background-color: #d32f2f;
+}
+
+button.add-btn:hover {
+  background-color: #374493;
+}
+
+/* Task List Styling */
+.task-list {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Individual Task Item */
+.task-item {
+  /* background-color: white; */
+  padding: 15px 20px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 5px solid #4c63b6;
+
+}
+
+/* Buttons inside Task Items */
+.task-actions button {
+  background: none;
+  border: none;
+  width: 20%;
+  margin-left: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  color: #4c63b6;
+  transition: color 0.2s;
+}
+
+.task-actions button:hover {
+  color: #1f2d6c;
+}
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #410bd4;
+  color: white;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+
+.task-container {
+  margin-top: 20px;
+  display: flex;
+  /* width: 100%; */
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+  padding: 0% 10%;
+}
+
+
+
+.task-section{
+  flex: 1;
+  /* background-color: #fff; */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  width: 100%;
+  height: 70vh;
+  overflow: scroll;
+  scrollbar-width: none;
+  /* min-height: 10vh; */
+}
+.task-section:first-child .task-item {
+  background-color: rgba(208, 236, 50, 0.661);
+}
+.task-section:first-child {
+  background-color: rgba(214, 247, 26, 0.354);
+}
+.task-section:nth-child(2) .task-item {
+  background-color: rgba(44, 255, 47, 0.661);
+}
+.task-section:nth-child(2) {
+  background-color: rgba(33, 247, 26, 0.354);
+}
+
+.task-item input[type="text"] {
+  width: 100%;
+  margin-right: 2%;
+  background: transparent;
+  font-size: 16px;
+}
+.task-item .content {
+  width: 80%;
+  display: flex;
+  /* align-items: self-start; */
+  justify-content: left;
+  overflow-x: scroll;
+  scrollbar-width: none;
+}

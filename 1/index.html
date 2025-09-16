@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        align-items: center;
+        justify-content: center;
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+
+    }
+
+    button {
+      margin: 5px;
+    }
+    .result {
+        text-align: center;
+    }
+</style>
+<body>
+    <script src="prac1.js"></script>
+    <h1>Vote for Your Favourite language</h1>
+    <div class="buttons">
+        <button onclick=vote("javascript")>JavaScript</button>
+        <button onclick=vote('python')>Python</button>
+        <button onclick=vote('java')>Java</button>
+    </div>
+    <div class="result">
+        <p>JavaScript : <span id="js-votes">0</span></p>
+        <p>Python : <span id="py-votes">0</span></p>
+        <p>Java : <span id="java-votes">0</span></p>
+    </div>
+</body>
+</html>
