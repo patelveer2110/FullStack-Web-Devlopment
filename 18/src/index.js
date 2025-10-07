@@ -26,7 +26,7 @@ app.use(notFound);
 app.use(errorHandler);
 
 // Start
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 3002;
 const URI = "mongodb+srv://23dcs138_db_user:D1M0BIlfw0RynrsD@cluster0.o9rlket.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0";
 
 connectDB(URI)
